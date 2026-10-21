@@ -1,5 +1,7 @@
 # FishOnMC Tracker
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/finalpantasy)
+
 FishOnMC Tracker is a local companion app for the FishOnMC Minecraft server. It includes the fish compendium, locations, bait/setup references, individual catch history, and an Everything Compendium with 30 objectives per fully attainable fish/location: Caught, five sizes, four variants, and twenty exact size-by-variant combinations.
 
 This is an unofficial community project. It is not affiliated with or endorsed by FishOnMC, Mojang, or Microsoft.
@@ -23,3 +25,7 @@ The bundled reference snapshot includes 17 locations and 361 fish. Newly release
 ## License and attribution
 
 Tracker and catch-collector source code is available under the [MIT License](LICENSE). Original replacement artwork is licensed separately under CC BY-NC-SA 4.0. FishOnMC Wiki-derived text, facts, and media retain the wiki's CC BY-SA 4.0 terms. See [RIGHTS.md](RIGHTS.md) for scope, attribution, trademarks, and bundled-project notices.
+
+## Support
+
+Free hobby project. If it helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/finalpantasy). Thank you!
